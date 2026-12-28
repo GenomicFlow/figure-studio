@@ -24,6 +24,8 @@ The ZIP contains a **300 dpi PNG**, a **PDF** and an **SVG**. Repeating the expo
 
 Use UTF-8, a header row with unique names, commas between fields and a decimal point. Each notebook includes example rows.
 
+**Try a downloadable example:** [percentage-map-example.csv](./percentage-map-example.csv) ([raw CSV](https://raw.githubusercontent.com/GenomicFlow/figure-studio/main/percentage-map-example.csv)). Save the raw file and select **Colab upload** in the Percentage heatmap notebook. The fictional table includes a decimal, a zero and a missing value. If Excel exports semicolon-separated fields or decimal commas, export a comma-delimited CSV with decimal points before uploading.
+
 | Figure | Columns in order | How to read it |
 | --- | --- | --- |
 | Percentage heatmap | Row label, then percentages from 0 to 100 | The scale stays fixed. Hatching marks empty cells. |
