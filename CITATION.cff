@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it and identify the notebook and commit used."
+title: "Figure Studio"
+type: software
+authors:
+  - name: "GenomicFlow"
+date-released: 2026-12-16
+repository-code: "https://github.com/GenomicFlow/figure-studio"
+url: "https://github.com/GenomicFlow/figure-studio"
